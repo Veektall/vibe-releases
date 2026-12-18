@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.7.4",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.4.apk",
-  "sha256": "fca230444d6c9c22ccc55c7962e38b843edd8024b56c7bb4019b959d3dc20f46",
-  "size": 21964338,
-  "notes": "Live voice no longer hears itself through the car speakers."
+  "versionCode": 29,
+  "versionName": "2.8",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.8.apk",
+  "sha256": "a3df8cbfc744f5efef15205cb0adbb910ca980bce0e62b42f302fca6019dca73",
+  "size": 21968434,
+  "notes": "Vibe can look up live info: news, fuel prices, scores."
 }
