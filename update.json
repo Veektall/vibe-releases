@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.7.3",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.3.apk",
-  "sha256": "a5d5882caca9a6e837a561c357c1907ef2fd3db873c17e46d81f1c1e6498361b",
+  "versionCode": 28,
+  "versionName": "2.7.4",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.4.apk",
+  "sha256": "fca230444d6c9c22ccc55c7962e38b843edd8024b56c7bb4019b959d3dc20f46",
   "size": 21964338,
-  "notes": "Tuned for 32-bit head units: lighter 3D, faster start."
+  "notes": "Live voice no longer hears itself through the car speakers."
 }
