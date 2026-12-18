@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5.1",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.1.apk",
-  "sha256": "ccb84f802dee36da088940ca905baa71d105a204ffed81941966aa680dc047ce",
-  "size": 21935666,
-  "notes": "Welcome car framed to fit the screen."
+  "versionCode": 17,
+  "versionName": "2.5.2",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.2.apk",
+  "sha256": "3203d4e16c9d7cfca279b38fdb7d196f2e3a7b32ef2d3dd173e292c0a4dedbbd",
+  "size": 21939762,
+  "notes": "Clean round tyres. Choose your car colour with presets or a colour mixer (Settings > Car colour)."
 }
