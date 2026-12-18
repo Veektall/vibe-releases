@@ -2,7 +2,7 @@
   "versionCode": 8,
   "versionName": "2.1.1",
   "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.1.1.apk",
-  "sha256": "9dcd921df36995c07d93f0e9bb1df36c1e861df3d4be8c3ea9866a6c3d1617ff",
+  "sha256": "e5e7350044a518dc880544453210dc09d88772fb7e2c84432aa9fb9b509ebb66",
   "size": 21546390,
-  "notes": "3D drive view now fills the screen."
+  "notes": "3D drive view fills the screen; updates resume on slow connections."
 }
