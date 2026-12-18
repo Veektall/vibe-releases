@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "2.7.2",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.2.apk",
-  "sha256": "8e390276f48c2a2bb5faa98ea80c41dcb720bbb82d2a8f3847cd7fbc6e124be9",
+  "versionCode": 27,
+  "versionName": "2.7.3",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.3.apk",
+  "sha256": "a5d5882caca9a6e837a561c357c1907ef2fd3db873c17e46d81f1c1e6498361b",
   "size": 21964338,
-  "notes": "Unit details now include a mic and Hey Vibe check."
+  "notes": "Tuned for 32-bit head units: lighter 3D, faster start."
 }
