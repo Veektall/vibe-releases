@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.3",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.3.apk",
-  "sha256": "dc3b10d782a0f72a9a6aa5ca58fbebb55979c388bc19bcb421804a7fed86b13c",
-  "size": 21550486,
-  "notes": "Hey Vibe voice wake: say \"Hey Vibe\" then a command."
+  "versionCode": 12,
+  "versionName": "2.3.1",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.3.1.apk",
+  "sha256": "729b40c914b5a343f10ace2f98980e56e6a662e9d9318a58535891c771b101be",
+  "size": 21554582,
+  "notes": "Hey Vibe rebuilt: steadier always-listening, chime when it hears you, status in Settings."
 }
