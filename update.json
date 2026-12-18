@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.apk",
-  "sha256": "982c1b9a9718f5978640dff160d0b33abf68e018c1318566a961303cfa4a6115",
+  "versionCode": 16,
+  "versionName": "2.5.1",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.1.apk",
+  "sha256": "ccb84f802dee36da088940ca905baa71d105a204ffed81941966aa680dc047ce",
   "size": 21935666,
-  "notes": "New Hey Vibe: offline wake word that only listens for Hey Vibe. Bigger car on the welcome screen, full greeting, choose Vibe's voice."
+  "notes": "Welcome car framed to fit the screen."
 }
