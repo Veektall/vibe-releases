@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.2",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.2.apk",
-  "sha256": "3203d4e16c9d7cfca279b38fdb7d196f2e3a7b32ef2d3dd173e292c0a4dedbbd",
+  "versionCode": 18,
+  "versionName": "2.5.3",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.3.apk",
+  "sha256": "6aefd44309d6346c4f2b46aaf715fc581f37569559b937acfa59df1ac94a45a1",
   "size": 21939762,
-  "notes": "Clean round tyres. Choose your car colour with presets or a colour mixer (Settings > Car colour)."
+  "notes": "Vibe no longer starts a route unless you ask to go somewhere; it suggests places and asks which one."
 }
