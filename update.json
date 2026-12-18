@@ -1,0 +1,8 @@
+{
+  "versionCode": 7,
+  "versionName": "2.1",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.1.apk",
+  "sha256": "d415edaa7307204b759a574e2f694912bdeeccf1f6e85d8ac1a269e305f8ae2a",
+  "size": 21542294,
+  "notes": "Keyboard closes properly, screen views, lane-aware 3D drive, built-in Music and Phone, 3D light show, auto-updates."
+}
