@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.5.4",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.4.apk",
-  "sha256": "3bf7b4b577906a8a097e007a63b123d7ce48ca52c8d1e4c65364e8e256d2ceb8",
-  "size": 21939762,
-  "notes": "Voice: questions go to the AI instead of triggering shortcuts; calls only on 'call ...'."
+  "versionCode": 20,
+  "versionName": "2.6",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.apk",
+  "sha256": "b688f0d4df6327344dd28232385fa6c37507ad48f377915aeba3a83aa3073238",
+  "size": 21943858,
+  "notes": "Light look by day, dark by night. Voice works without Google (Vibe listens itself). Faster answers."
 }
