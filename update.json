@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.7.1",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.1.apk",
-  "sha256": "a1d680a476aa3e349bb5ded3fb44bc7caf65996a37a408722c94071669f22cc7",
+  "versionCode": 26,
+  "versionName": "2.7.2",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.2.apk",
+  "sha256": "8e390276f48c2a2bb5faa98ea80c41dcb720bbb82d2a8f3847cd7fbc6e124be9",
   "size": 21964338,
-  "notes": "Live voice (Gemini Live). Update line shows download progress."
+  "notes": "Unit details now include a mic and Hey Vibe check."
 }
