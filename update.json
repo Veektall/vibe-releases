@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "2.9.2",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.9.2.apk",
-  "sha256": "47e1d7907a37db2162ecb8d4c97672b31e6066fc47e956edb2ce976a80d5bada",
+  "versionCode": 34,
+  "versionName": "2.9.3",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.9.3.apk",
+  "sha256": "018354ca0b40aa89333b92136c0e6568e98824841481b5d648787436313098db",
   "size": 21972530,
-  "notes": "Vibe answers everything until you say Bye Vibe."
+  "notes": "Trip average no longer jumps while parked."
 }
