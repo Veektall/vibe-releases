@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.3",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.3.apk",
-  "sha256": "6aefd44309d6346c4f2b46aaf715fc581f37569559b937acfa59df1ac94a45a1",
+  "versionCode": 19,
+  "versionName": "2.5.4",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.5.4.apk",
+  "sha256": "3bf7b4b577906a8a097e007a63b123d7ce48ca52c8d1e4c65364e8e256d2ceb8",
   "size": 21939762,
-  "notes": "Vibe no longer starts a route unless you ask to go somewhere; it suggests places and asks which one."
+  "notes": "Voice: questions go to the AI instead of triggering shortcuts; calls only on 'call ...'."
 }
