@@ -1,0 +1,18 @@
+{
+  "regions": [
+    {
+      "name": "lagos",
+      "label": "Lagos",
+      "bbox": [
+        6.38,
+        3.05,
+        6.75,
+        3.65
+      ],
+      "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/maps/lagos.bin",
+      "sha256": "e06d03563efc83ca6af0c87b69bf60ba144d8e8793282439dd1024d87771c38c",
+      "size": 5975087
+    }
+  ],
+  "credit": "Map data (c) OpenStreetMap contributors, ODbL"
+}
