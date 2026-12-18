@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "2.6.2",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.2.apk",
-  "sha256": "a796650a2271c236f98e0858aebe7532381856a02cadc8692d821b0ceec0b5b4",
+  "versionCode": 23,
+  "versionName": "2.6.3",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.3.apk",
+  "sha256": "547ac3d2b958c22ad46b1face0d0912cdd31de80fdf803ef153ffced7cdb6fd8",
   "size": 21947954,
-  "notes": "Settings > Send unit details. Light look covers every panel. Map follows day/night."
+  "notes": "Full light look: panels, sheets and a bright studio floor with soft shadows under the car."
 }
