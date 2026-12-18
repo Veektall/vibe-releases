@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.6.3",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.3.apk",
-  "sha256": "547ac3d2b958c22ad46b1face0d0912cdd31de80fdf803ef153ffced7cdb6fd8",
-  "size": 21947954,
-  "notes": "Full light look: panels, sheets and a bright studio floor with soft shadows under the car."
+  "versionCode": 24,
+  "versionName": "2.7",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.7.apk",
+  "sha256": "21b971373719989c97b74f2c0ae3d796c9de46ff5f7964e7ffc0dfb3fd761c7d",
+  "size": 21964338,
+  "notes": "Live voice: Gemini Live streams your voice and answers in under a second, like Sixth Sense."
 }
