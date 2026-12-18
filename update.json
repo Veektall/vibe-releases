@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.3.1",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.3.1.apk",
-  "sha256": "729b40c914b5a343f10ace2f98980e56e6a662e9d9318a58535891c771b101be",
+  "versionCode": 13,
+  "versionName": "2.4",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.4.apk",
+  "sha256": "f9ea112655691037ac026dcfbc4ba5295e44020bcd9150813cef37f3d7138318",
   "size": 21554582,
-  "notes": "Hey Vibe rebuilt: steadier always-listening, chime when it hears you, status in Settings."
+  "notes": "Welcome screen with your name and the 3D Vibe on each start; set your name in Settings."
 }
