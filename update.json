@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "2.9",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.9.apk",
-  "sha256": "9186029b6ac2eeda492d17414e6b43bab7f7633aac4debd0882a7a148d5d562e",
-  "size": 21968434,
-  "notes": "One Gemini voice for everything Vibe says: welcome, routes, turns, answers."
+  "versionCode": 32,
+  "versionName": "2.9.1",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.9.1.apk",
+  "sha256": "5222a0d7b438dddd414405fa4ae736733837a5d43f7ac6f9d70eefa20f3186d0",
+  "size": 21972530,
+  "notes": "Say Bye Vibe to end the conversation."
 }
