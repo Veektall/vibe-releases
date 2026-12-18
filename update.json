@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.4",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.4.apk",
-  "sha256": "f9ea112655691037ac026dcfbc4ba5295e44020bcd9150813cef37f3d7138318",
+  "versionCode": 14,
+  "versionName": "2.4.1",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.4.1.apk",
+  "sha256": "fdd0e3d12186259afafe1756a1dfcf89a528103b75c67fc0459733c06429037a",
   "size": 21554582,
-  "notes": "Welcome screen with your name and the 3D Vibe on each start; set your name in Settings."
+  "notes": "Bigger car, full greeting text, choose Vibe's voice, speed and pitch. Hey Vibe paused while a better wake engine is built."
 }
