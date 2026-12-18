@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.2.1",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.2.1.apk",
-  "sha256": "a01d352547c725a5a08fc42024dc7b86bc58b509ff7d0180144d8f1bbd4753a9",
+  "versionCode": 11,
+  "versionName": "2.3",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.3.apk",
+  "sha256": "dc3b10d782a0f72a9a6aa5ca58fbebb55979c388bc19bcb421804a7fed86b13c",
   "size": 21550486,
-  "notes": "Swipe the now-playing card down to hide it; tap or swipe up its tab to bring it back."
+  "notes": "Hey Vibe voice wake: say \"Hey Vibe\" then a command."
 }
