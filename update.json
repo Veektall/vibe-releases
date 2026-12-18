@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.6.1",
-  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.1.apk",
-  "sha256": "682f1cf8f20a8dd49f77e9ef9b714842f35d426f7a381bf93b9d74ebf648d436",
-  "size": 21943858,
-  "notes": "Large and XL now scale the whole screen evenly."
+  "versionCode": 22,
+  "versionName": "2.6.2",
+  "url": "https://raw.githubusercontent.com/Veektall/vibe-releases/main/apks/VibeDrive-2.6.2.apk",
+  "sha256": "a796650a2271c236f98e0858aebe7532381856a02cadc8692d821b0ceec0b5b4",
+  "size": 21947954,
+  "notes": "Settings > Send unit details. Light look covers every panel. Map follows day/night."
 }
